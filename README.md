@@ -151,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2073-time-needed-to-buy-tickets](https://github.com/MehulGupta03/leetcode_practice/tree/master/2073-time-needed-to-buy-tickets) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/MehulGupta03/leetcode_practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/MehulGupta03/leetcode_practice/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3894-traffic-signal-color](https://github.com/MehulGupta03/leetcode_practice/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/MehulGupta03/leetcode_practice/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2409-count-days-spent-together](https://github.com/MehulGupta03/leetcode_practice/tree/master/2409-count-days-spent-together) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MehulGupta03/leetcode_practice/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/MehulGupta03/leetcode_practice/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -244,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MehulGupta03/leetcode_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/MehulGupta03/leetcode_practice/tree/master/3870-count-commas-in-range) |
 | [3875-construct-uniform-parity-array-i](https://github.com/MehulGupta03/leetcode_practice/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/MehulGupta03/leetcode_practice/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
